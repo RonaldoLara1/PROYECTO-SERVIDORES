@@ -1,10 +1,13 @@
-<!DOCTYPE html>
-<html>
-<head>
-</head>
-<body>
-    <?php
-    echo "<h1> Hola Ya Jalo</h1>";
-    ?>
-</body>
-</html>
+<form action="login.php" method="POST">
+
+    <input type="text" name="username" placeholder="Usuario" required>
+
+    <br><br>
+
+    <input type="password" name="password" placeholder="Contraseña" required>
+
+    <br><br>
+
+    <button type="submit">Iniciar sesión</button>
+
+</form>
